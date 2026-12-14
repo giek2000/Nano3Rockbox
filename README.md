@@ -36,6 +36,10 @@ Download the latest installer from the
 It is a single Windows program — nothing else to install. Right-click it and
 choose **Run as administrator** (it needs that to access the iPod's storage).
 
+**On Linux**, there is a command-line installer that builds everything from
+source and runs the same steps: see
+[Installing on Linux](utils/ipodnano3g/installer/linux/README.md).
+
 ---
 
 ## Using the app
